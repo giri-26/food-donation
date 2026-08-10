@@ -1,4 +1,4 @@
-# Harvest Link — Smart Food Donation & Waste Reduction Platform
+# Share Bite — Smart Food Donation & Waste Reduction Platform
 
 A full-stack, LAN-first platform connecting **Donors**, **NGOs**, **Volunteers**, and **Admins**
 to rescue surplus food in real time — no cloud services, no internet dependency. Everything runs
